@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootGlassBg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_glass"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Main App Content -->
+    <LinearLayout
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:padding="6dp">
+
+        <!-- Top Liquid Glass Dock Bar -->
+        <LinearLayout
+            android:id="@+id/topDockBar"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_glass_dock"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:paddingHorizontal="8dp"
+            android:layout_marginBottom="6dp">
+
+            <LinearLayout
+                android:id="@+id/gameDockRow"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <Button
+                    android:id="@+id/btnGameEts2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="56dp"
+                    android:paddingHorizontal="9dp"
+                    android:background="@drawable/bg_glass_btn_red"
+                    android:text="ETS2"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnGameFifa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="64dp"
+                    android:paddingHorizontal="9dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="FIFA 22"
+                    android:textColor="#F8FAFC"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnGameGta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="58dp"
+                    android:paddingHorizontal="9dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="GTA V"
+                    android:textColor="#F8FAFC"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="P1 • Wi-Fi Ready"
+                android:textColor="#FCA5A5"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="6dp" />
+
+            <LinearLayout
+                android:id="@+id/actionDockRow"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <Button
+                    android:id="@+id/btnScanQr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="54dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/bg_glass_btn_red"
+                    android:text="QR"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnSlot"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="36dp"
+                    android:paddingHorizontal="6dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="P1"
+                    android:textColor="#F87171"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnTilt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="52dp"
+                    android:paddingHorizontal="6dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="Tilt: OFF"
+                    android:textColor="#E2E8F0"
+                    android:textSize="9sp"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnSetup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="64dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/bg_glass_btn_red"
+                    android:text="Connect"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="42dp"
+                    android:paddingHorizontal="7dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="⚙"
+                    android:textColor="#FCA5A5"
+                    android:textSize="13sp"
+                    android:layout_marginEnd="4dp" />
+
+                <Button
+                    android:id="@+id/btnPause"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:minWidth="40dp"
+                    android:paddingHorizontal="6dp"
+                    android:background="@drawable/bg_glass_btn"
+                    android:text="ESC"
+                    android:textColor="#F8FAFC"
+                    android:textSize="10sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Animated Screen Container -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <!-- SCREEN 1: ETS2 TRUCK COCKPIT + CAB LOOK TOUCHPAD -->
+            <LinearLayout
+                android:id="@+id/layoutEts2"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.25"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_glass_panel"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:padding="5dp"
+                    android:layout_marginEnd="6dp">
+
+                    <com.wincontroller.ets2.SteeringWheelView
+                        android:id="@+id/steeringWheel"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:id="@+id/leftStalkRow"
+                        android:layout_width="match_parent"
+                        android:layout_height="38dp"
+                        android:orientation="horizontal"
+                        android:clipChildren="false"
+                        android:clipToPadding="false">
+
+                        <Button android:id="@+id/btnBlinkL" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="◀ L" android:textColor="#F8FAFC" android:textSize="10sp" />
+                        <Button android:id="@+id/btnHazard" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn_red" android:text="HAZ" android:textColor="#FFFFFF" android:textSize="10sp" />
+                        <Button android:id="@+id/btnBlinkR" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="R ▶" android:textColor="#F8FAFC" android:textSize="10sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.35"
+                    android:orientation="vertical"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:layout_marginEnd="6dp">
+
+                    <com.wincontroller.ets2.DashboardClusterView
+                        android:id="@+id/dashCluster"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="0.95"
+                        android:layout_marginBottom="4dp" />
+
+                    <!-- ETS2 Screen / Cab Look Touchpad -->
+                    <com.wincontroller.ets2.TouchMovePadView
+                        android:id="@+id/ets2LookPad"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginBottom="4dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1.25"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_glass_panel"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:padding="4dp">
+
+                        <LinearLayout android:id="@+id/consoleRow1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnEngine" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn_red" android:text="ENGINE" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            <Button android:id="@+id/btnHandbrake" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn_red" android:text="P-BRAKE" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            <Button android:id="@+id/btnCruise" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="CRUISE" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@+id/consoleRow2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnLights" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="LIGHTS" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnHiBeam" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="HI-BEAM" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnWipers" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="WIPERS" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@+id/consoleRow3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnAirHorn" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn_red" android:text="AIR HORN" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            <Button android:id="@+id/btnRetarder" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="RETARDER" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnTrailer" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="TRAILER" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@+id/consoleRow4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnCam1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="CABIN 1" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnCam2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="CHASE 2" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnMap" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="MAP" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1.0"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_glass_panel"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:padding="5dp">
+
+                    <LinearLayout
+                        android:id="@+id/rightTopRow"
+                        android:layout_width="match_parent"
+                        android:layout_height="38dp"
+                        android:orientation="horizontal"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:layout_marginBottom="4dp">
+
+                        <Button android:id="@+id/btnGearDown" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="GEAR -" android:textColor="#F8FAFC" android:textSize="10sp" />
+                        <Button android:id="@+id/btnGearUp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn_red" android:text="GEAR +" android:textColor="#FFFFFF" android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:orientation="horizontal">
+
+                        <com.wincontroller.ets2.PedalView android:id="@+id/brakePedal" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" />
+                        <com.wincontroller.ets2.PedalView android:id="@+id/gasPedal" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- SCREEN 2: FIFA 22 — XBOX 360 / STEAM + FC MOBILE + STICK/HUD EDITOR -->
+            <LinearLayout
+                android:id="@+id/layoutFifa"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <!-- FIFA 22 Adjustable HUD & Xbox Mode Toolbar -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="34dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_glass_dock"
+                    android:paddingHorizontal="10dp"
+                    android:layout_marginBottom="5dp">
+
+                    <TextView
+                        android:id="@+id/tvFifaHint"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="FIFA 22 • XBOX 360 / STEAM CONTROLLER"
+                        android:textColor="#FCA5A5"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+
+                    <Button android:id="@+id/btnFcStickDown" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="34dp" android:paddingHorizontal="6dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="S-" android:textColor="#FFFFFF" android:textSize="9sp" android:visibility="gone" />
+                    <Button android:id="@+id/btnFcStickUp" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="34dp" android:paddingHorizontal="6dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="S+" android:textColor="#FFFFFF" android:textSize="9sp" android:visibility="gone" />
+                    <Button android:id="@+id/btnFcSizeDown" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="34dp" android:paddingHorizontal="6dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="A-" android:textColor="#FFFFFF" android:textSize="9sp" android:visibility="gone" />
+                    <Button android:id="@+id/btnFcSizeUp" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="34dp" android:paddingHorizontal="6dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="A+" android:textColor="#FFFFFF" android:textSize="9sp" android:visibility="gone" />
+                    <Button android:id="@+id/btnFcResetHud" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="48dp" android:paddingHorizontal="8dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="RESET" android:textColor="#FCA5A5" android:textSize="9sp" android:visibility="gone" />
+                    <Button android:id="@+id/btnFcEditHud" android:layout_width="wrap_content" android:layout_height="26dp" android:minWidth="74dp" android:paddingHorizontal="10dp" android:background="@drawable/bg_glass_btn_red" android:text="ADJUST HUD" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:clipChildren="false"
+                    android:clipToPadding="false">
+
+                    <!-- Left: Adjustable 360° Virtual Stick + Tactics D-Pad -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.15"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_glass_panel"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:padding="5dp"
+                        android:layout_marginEnd="5dp">
+
+                        <LinearLayout
+                            android:id="@+id/fcTacticsRow"
+                            android:layout_width="match_parent"
+                            android:layout_height="30dp"
+                            android:orientation="horizontal"
+                            android:layout_marginBottom="4dp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <Button android:id="@+id/btnFcTacUp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="2dp" android:background="@drawable/bg_glass_btn" android:text="▲ ATK" android:textColor="#F8FAFC" android:textSize="8sp" />
+                            <Button android:id="@+id/btnFcTacDn" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="2dp" android:background="@drawable/bg_glass_btn" android:text="▼ DEF" android:textColor="#F8FAFC" android:textSize="8sp" />
+                            <Button android:id="@+id/btnFcTacL" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="2dp" android:background="@drawable/bg_glass_btn" android:text="◀ OFF" android:textColor="#F8FAFC" android:textSize="8sp" />
+                            <Button android:id="@+id/btnFcTacR" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="▶ PR" android:textColor="#F8FAFC" android:textSize="8sp" />
+                        </LinearLayout>
+
+                        <com.wincontroller.ets2.VirtualStickView
+                            android:id="@+id/fifaStick"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
+                    </LinearLayout>
+
+                    <!-- Center: Modifiers, Fake Shot, Skills & Screen/Camera Swipe Pad -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.95"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_glass_panel"
+                        android:padding="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false">
+
+                        <LinearLayout android:id="@+id/fcModRow1" android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal" android:layout_marginBottom="3dp" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnFcSwitch" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn" android:text="LB SW" android:textColor="#FFFFFF" android:textSize="8sp" />
+                            <Button android:id="@+id/btnFcJockey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn" android:text="LT JCK" android:textColor="#FFFFFF" android:textSize="8sp" />
+                            <Button android:id="@+id/btnFcChip" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="CHIP" android:textColor="#FFFFFF" android:textSize="8sp" />
+                        </LinearLayout>
+
+                        <LinearLayout android:id="@+id/fcModRow2" android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal" android:layout_marginBottom="4dp" android:clipChildren="false" android:clipToPadding="false">
+                            <Button android:id="@+id/btnFcFinesse" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn_red" android:text="RB FINESSE" android:textColor="#FFFFFF" android:textSize="8sp" android:textStyle="bold" />
+                            <Button android:id="@+id/btnFcFakeShot" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn_red" android:text="FAKE SHOT" android:textColor="#FFFFFF" android:textSize="8sp" android:textStyle="bold" />
+                            <Button android:id="@+id/btnFcSelect" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.7" android:background="@drawable/bg_glass_btn" android:text="CAM" android:textColor="#F8FAFC" android:textSize="8sp" />
+                        </LinearLayout>
+
+                        <!-- Right-Stick / Screen Move Touchpad -->
+                        <com.wincontroller.ets2.TouchMovePadView
+                            android:id="@+id/fifaLookPad"
+                            android:layout_width="match_parent"
+                            android:layout_height="38dp"
+                            android:layout_marginBottom="4dp" />
+
+                        <Button android:id="@+id/btnFcSkillUp" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginBottom="2dp" android:background="@drawable/bg_glass_btn" android:text="▲ RS SKILL" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="2dp">
+                            <Button android:id="@+id/btnFcSkillL" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="2dp" android:background="@drawable/bg_glass_btn" android:text="◀ RS L" android:textColor="#F8FAFC" android:textSize="9sp" />
+                            <Button android:id="@+id/btnFcSkillR" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="RS R ▶" android:textColor="#F8FAFC" android:textSize="9sp" />
+                        </LinearLayout>
+                        <Button android:id="@+id/btnFcSkillDn" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="▼ RS SKILL" android:textColor="#F8FAFC" android:textSize="9sp" />
+                    </LinearLayout>
+
+                    <!-- Right: Draggable & Resizable FC Mobile / Xbox Action Arc -->
+                    <LinearLayout
+                        android:id="@+id/fcRightZone"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.45"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:background="@drawable/bg_glass_panel"
+                        android:padding="5dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false">
+
+                        <LinearLayout
+                            android:id="@+id/fcArcTop"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <Button android:id="@+id/btnFcThrough" android:layout_width="74dp" android:layout_height="74dp" android:layout_marginEnd="14dp" android:background="@drawable/bg_fc_circle_amber" android:text="THROUGH
+(Y)" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                            <Button android:id="@+id/btnFcShoot" android:layout_width="82dp" android:layout_height="82dp" android:background="@drawable/bg_fc_circle_red" android:text="SHOOT
+(B)" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/fcArcBottom"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1.1"
+                            android:gravity="center"
+                            android:orientation="horizontal"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <Button android:id="@+id/btnFcLob" android:layout_width="70dp" android:layout_height="70dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_fc_circle_blue" android:text="LOB/SLIDE
+(X)" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                            <Button android:id="@+id/btnFcPass" android:layout_width="80dp" android:layout_height="80dp" android:layout_marginEnd="10dp" android:background="@drawable/bg_fc_circle_green" android:text="PASS
+(A)" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                            <Button android:id="@+id/btnFcSprint" android:layout_width="88dp" android:layout_height="88dp" android:background="@drawable/bg_fc_circle_sprint" android:text="SPRINT
+(RT)" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- SCREEN 3: GTA V AUTO-VEHICLE CONTROLLER + SCREEN MOVE PAD -->
+            <LinearLayout
+                android:id="@+id/layoutGta"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <LinearLayout
+                    android:id="@+id/gtaVehicleDock"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_glass_dock"
+                    android:paddingHorizontal="8dp"
+                    android:layout_marginBottom="5dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false">
+
+                    <TextView
+                        android:id="@+id/tvGtaMode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="GTA V • ON FOOT"
+                        android:textColor="#EF4444"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:layout_marginEnd="8dp" />
+
+                    <Button android:id="@+id/btnGtaFoot" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn_red" android:text="ON FOOT" android:textColor="#FFFFFF" android:textSize="9sp" />
+                    <Button android:id="@+id/btnGtaCar" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn" android:text="CAR" android:textColor="#E2E8F0" android:textSize="9sp" />
+                    <Button android:id="@+id/btnGtaBike" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:layout_marginEnd="3dp" android:background="@drawable/bg_glass_btn" android:text="BIKE" android:textColor="#E2E8F0" android:textSize="9sp" />
+                    <Button android:id="@+id/btnGtaHeli" android:layout_width="0dp" android:layout_height="28dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="HELI" android:textColor="#E2E8F0" android:textSize="9sp" />
+                    <Button android:id="@+id/btnGtaEditStick" android:layout_width="wrap_content" android:layout_height="28dp" android:paddingHorizontal="7dp" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="MOVE STICK" android:textColor="#FCA5A5" android:textSize="8sp" />
+
+                    <Button
+                        android:id="@+id/btnGtaEnterExit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:paddingHorizontal="10dp"
+                        android:background="@drawable/bg_glass_btn_red"
+                        android:text="ENTER CAR (F)"
+                        android:textColor="#FFFFFF"
+                        android:textSize="9sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:clipChildren="false"
+                    android:clipToPadding="false">
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.2"
+                        android:background="@drawable/bg_glass_panel"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:padding="5dp"
+                        android:layout_marginEnd="6dp">
+
+                        <com.wincontroller.ets2.VirtualStickView android:id="@+id/gtaStick" android:layout_width="match_parent" android:layout_height="match_parent" />
+                        <com.wincontroller.ets2.SteeringWheelView android:id="@+id/gtaWheel" android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.25"
+                        android:orientation="vertical"
+                        android:layout_marginEnd="6dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false">
+
+                        <com.wincontroller.ets2.DashboardClusterView
+                            android:id="@+id/gtaCluster"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="0.85"
+                            android:layout_marginBottom="4dp"
+                            android:visibility="gone" />
+
+                        <!-- Dedicated GTA V Screen / Camera Move Touchpad -->
+                        <com.wincontroller.ets2.TouchMovePadView
+                            android:id="@+id/gtaLookPad"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="0.65"
+                            android:layout_marginBottom="4dp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1.15"
+                            android:orientation="vertical"
+                            android:background="@drawable/bg_glass_panel"
+                            android:padding="4dp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <LinearLayout android:id="@+id/gtaRow1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                                <Button android:id="@+id/btnGta1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="RELOAD" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="WEAPON" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="COVER" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            </LinearLayout>
+                            <LinearLayout android:id="@+id/gtaRow2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                                <Button android:id="@+id/btnGta4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="CAM (V)" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="PHONE" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta6" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="SPECIAL" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            </LinearLayout>
+                            <LinearLayout android:id="@+id/gtaRow3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:clipChildren="false" android:clipToPadding="false">
+                                <Button android:id="@+id/btnGta7" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="CROUCH" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta8" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn_red" android:text="HORN (E)" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGta9" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:background="@drawable/bg_glass_btn" android:text="LIGHTS" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1.1"
+                        android:background="@drawable/bg_glass_panel"
+                        android:padding="5dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false">
+
+                        <LinearLayout
+                            android:id="@+id/gtaRightFoot"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+                                <Button android:id="@+id/btnGtaAim" android:layout_width="74dp" android:layout_height="74dp" android:layout_marginEnd="12dp" android:background="@drawable/bg_fc_circle_blue" android:text="AIM" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                <Button android:id="@+id/btnGtaFire" android:layout_width="84dp" android:layout_height="84dp" android:background="@drawable/bg_fc_circle_red" android:text="FIRE" android:textColor="#FFFFFF" android:textSize="12sp" android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:orientation="horizontal">
+                                <Button android:id="@+id/btnGtaJump" android:layout_width="74dp" android:layout_height="74dp" android:layout_marginEnd="12dp" android:background="@drawable/bg_fc_circle_green" android:text="JUMP" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                                <Button android:id="@+id/btnGtaSprint" android:layout_width="82dp" android:layout_height="82dp" android:background="@drawable/bg_fc_circle_sprint" android:text="SPRINT" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/gtaRightDrive"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                                <Button android:id="@+id/btnGtaHandbrake" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="DRIFT" android:textColor="#FFFFFF" android:textSize="9sp" />
+                                <Button android:id="@+id/btnGtaDriveFire" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn_red" android:text="FIRE" android:textColor="#FFFFFF" android:textSize="9sp" />
+                            </LinearLayout>
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+                                <com.wincontroller.ets2.PedalView android:id="@+id/gtaBrakePedal" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" />
+                                <com.wincontroller.ets2.PedalView android:id="@+id/gtaGasPedal" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/gtaRightHeli"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:visibility="gone">
+
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                                <Button android:id="@+id/btnHeliYawL" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="◀ YAW" android:textColor="#FFFFFF" android:textSize="10sp" />
+                                <Button android:id="@+id/btnHeliYawR" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="YAW ▶" android:textColor="#FFFFFF" android:textSize="10sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                                <Button android:id="@+id/btnHeliDown" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="DESCEND" android:textColor="#FFFFFF" android:textSize="10sp" />
+                                <Button android:id="@+id/btnHeliUp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn_red" android:text="ASCEND" android:textColor="#FFFFFF" android:textSize="10sp" />
+                            </LinearLayout>
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+                                <Button android:id="@+id/btnHeliGear" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="GEAR (G)" android:textColor="#FFFFFF" android:textSize="10sp" />
+                                <Button android:id="@+id/btnHeliFire" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn_red" android:text="MISSILES" android:textColor="#FFFFFF" android:textSize="10sp" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- ====================================================================== -->
+    <!-- OVERLAY 1: LIQUID GLASS CONNECTION HUB (OPENED BY CONNECT)             -->
+    <!-- ====================================================================== -->
+    <FrameLayout
+        android:id="@+id/panelConnection"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#C8000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="560dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/bg_glass_modal"
+            android:padding="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/tvConnHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CONNECTION HUB  •  P1" android:textColor="#EF4444" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvConnSub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Same PC QR code connects multiple phones (P1–P4)" android:textColor="#94A3B8" android:textSize="10sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnConnClose" android:layout_width="wrap_content" android:layout_height="30dp" android:minWidth="58dp" android:background="@drawable/bg_glass_btn" android:text="CLOSE" android:textColor="#FFFFFF" android:textSize="10sp" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp" android:orientation="horizontal" android:layout_marginBottom="10dp">
+                <Button android:id="@+id/tabConnWifi" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/bg_glass_btn_red" android:text="WI-FI / SHARED QR" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" />
+                <Button android:id="@+id/tabConnUsb" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/bg_glass_btn" android:text="USB CABLE" android:textColor="#E2E8F0" android:textSize="10sp" android:textStyle="bold" />
+                <Button android:id="@+id/tabConnBt" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="BLUETOOTH" android:textColor="#E2E8F0" android:textSize="10sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/connTabWifiBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_glass_panel" android:padding="12dp">
+                <Button android:id="@+id/btnConnQr" android:layout_width="match_parent" android:layout_height="38dp" android:layout_marginBottom="6dp" android:background="@drawable/bg_glass_btn_red" android:text="SCAN SHARED PC QR CODE (ALL DEVICES P1–P4)" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Scan the same QR on 2–4 phones — each phone auto-registers its own player slot." android:textColor="#94A3B8" android:textSize="9sp" android:layout_marginBottom="8dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:orientation="horizontal">
+                    <EditText android:id="@+id/etConnIp" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1.5" android:layout_marginEnd="6dp" android:background="@drawable/bg_glass_input" android:hint="PC IP (192.168.1.15)" android:textColor="#FFFFFF" android:textColorHint="#64748B" android:textSize="12sp" android:paddingHorizontal="10dp" android:singleLine="true" />
+                    <EditText android:id="@+id/etConnPin" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.8" android:layout_marginEnd="6dp" android:background="@drawable/bg_glass_input" android:hint="PIN" android:textColor="#FFFFFF" android:textColorHint="#64748B" android:textSize="12sp" android:paddingHorizontal="10dp" android:singleLine="true" />
+                    <Button android:id="@+id/btnConnWifiApply" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:background="@drawable/bg_glass_btn_red" android:text="CONNECT" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/connTabUsbBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_glass_panel" android:padding="12dp" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Plug USB cable into PC &amp; turn ON USB Debugging.
+2. Click 'Enable USB Cable Bridge (ADB)' on PC receiver.
+3. Tap Connect USB below for zero-lag TCP (Port 8767)." android:textColor="#CBD5E1" android:textSize="11sp" android:layout_marginBottom="10dp" />
+                <Button android:id="@+id/btnConnUsb" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_glass_btn_red" android:text="CONNECT VIA USB CABLE (ZERO-LAG)" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/connTabBtBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_glass_panel" android:padding="12dp" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pair your phone with your Windows PC in Bluetooth settings first, then select your PC below (RFCOMM Channel 4)." android:textColor="#CBD5E1" android:textSize="11sp" android:layout_marginBottom="10dp" />
+                <Button android:id="@+id/btnConnBt" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_glass_btn_red" android:text="PICK PAIRED WINDOWS PC" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- ====================================================================== -->
+    <!-- OVERLAY 2: EXPANDED USER-FRIENDLY SETTINGS & THEME CUSTOMIZER          -->
+    <!-- ====================================================================== -->
+    <FrameLayout
+        android:id="@+id/panelSettings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B8000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone"
+        android:padding="12dp">
+
+        <ScrollView
+            android:layout_width="590dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_glass_modal"
+            android:padding="14dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                    <TextView android:id="@+id/tvSetHeader" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="CONTROLLER SETTINGS  •  CUSTOM THEME" android:textColor="#EF4444" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnSetClose" android:layout_width="wrap_content" android:layout_height="30dp" android:minWidth="60dp" android:background="@drawable/bg_glass_btn_red" android:text="DONE" android:textColor="#FFFFFF" android:textSize="10sp" />
+                </LinearLayout>
+
+                <!-- 1. Customizable UI Theme Picker -->
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="UI THEME PREFERENCE" android:textColor="#94A3B8" android:textSize="9sp" android:textStyle="bold" android:layout_marginBottom="4dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="32dp" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <Button android:id="@+id/btnThemeCrimson" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn_red" android:text="CRIMSON" android:textColor="#FFFFFF" android:textSize="9sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnThemeCyan" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="CYBER CYAN" android:textColor="#38BDF8" android:textSize="9sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnThemeEmerald" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_glass_btn" android:text="EMERALD" android:textColor="#22C55E" android:textSize="9sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnThemeGold" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="ROYAL GOLD" android:textColor="#F59E0B" android:textSize="9sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- 2. Sliders: Stick Size, Touchpad Look, Steering, Deadzone, Vibration, Opacity -->
+                <TextView android:id="@+id/tvSetStickSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Analog Stick Size: 100%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbStickSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="70" android:progress="35" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSetLookSens" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Screen Move Pad Sensitivity: 100%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbLookSens" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="150" android:progress="50" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSetVib" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Crash &amp; Foul Vibration Intensity: 85%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbVibIntensity" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="85" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSetSteer" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Steering Sensitivity: 100%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbSteerSens" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="150" android:progress="50" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSetDeadzone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Stick Deadzone: 8%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbDeadzone" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="30" android:progress="8" android:layout_marginBottom="4dp" />
+
+                <TextView android:id="@+id/tvSetOpacity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Glass Panel Opacity: 95%" android:textColor="#F8FAFC" android:textSize="11sp" android:textStyle="bold" />
+                <SeekBar android:id="@+id/sbOpacity" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="50" android:progress="45" android:layout_marginBottom="6dp" />
+
+                <!-- 3. Feature Switches -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <Switch android:id="@+id/swFifaXbox" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="FIFA 22 Xbox 360 / Steam" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                    <Switch android:id="@+id/swCrashRumble" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Crash &amp; Foul Rumble" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="4dp">
+                    <Switch android:id="@+id/swHaptic" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Button Haptics" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                    <Switch android:id="@+id/swKeepAwake" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Keep Screen Awake" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <Switch android:id="@+id/swAutoCenter" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Wheel Auto-Center" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                    <Switch android:id="@+id/swAnimations" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Dock Wave &amp; Bounce" android:textColor="#E2E8F0" android:textSize="10sp" android:checked="true" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <Button android:id="@+id/btnSetTestRumble" android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:background="@drawable/bg_glass_btn_red" android:text="TEST CRASH / FOUL RUMBLE" android:textColor="#FFFFFF" android:textSize="10sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnSetResetFifa" android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1" android:background="@drawable/bg_glass_btn" android:text="RESET ALL HUD &amp; STICKS" android:textColor="#FCA5A5" android:textSize="10sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</FrameLayout>
